@@ -1,5 +1,4 @@
-YAML
-name: First CI/CD Pipeline # 工作流名称
+name: First CI/CD Pipeline
 
 # 触发条件：这里指定在推送到 main 或 master 分支时触发
 on:
